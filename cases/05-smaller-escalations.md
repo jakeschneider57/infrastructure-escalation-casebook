@@ -18,6 +18,6 @@
 - worked the enrollment-profile state between Apple Business Manager and the MDM
 - applied a USB-C Power Delivery workaround to keep the devices stable while enrolling, since a power-negotiation issue was part of the failures
 
-**Outcome:** not recorded in my notes.
+**Outcome:** resolved. I wiped the iPads properly, applied the configuration profile, and the devices enrolled and synced to Intune.
 
 **Takeaway:** ADE problems are often in the hand-off between Apple Business Manager and the MDM, not on the device. Check profile assignment on both sides before wiping hardware.
